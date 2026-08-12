@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model artifacts
+output/
+data/
+*.pth
+*.pt
+*.ckpt
+*.zip
+
+# OS/editor
+.DS_Store
+Thumbs.db
